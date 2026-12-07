@@ -1,0 +1,23 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/debug/road_test_drive.gd" id="1_drive"]
+[ext_resource type="PackedScene" path="res://scenes/road/road_view.tscn" id="2_view"]
+
+[node name="Main" type="Node"]
+script = ExtResource("1_drive")
+
+[node name="RoadView" parent="." instance=ExtResource("2_view")]
+
+[node name="DebugLayer" type="CanvasLayer" parent="."]
+
+[node name="DebugLabel" type="Label" parent="DebugLayer"]
+offset_left = 4.0
+offset_top = 2.0
+offset_right = 300.0
+offset_bottom = 60.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_constants/shadow_offset_x = 1
+theme_override_constants/shadow_offset_y = 1
+theme_override_font_sizes/font_size = 8
+text = "ROAD RIOT"

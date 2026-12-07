@@ -1,0 +1,46 @@
+; Engine configuration file.
+; ROAD RIOT - Godot 4.3+ project settings.
+
+config_version=5
+
+[application]
+
+config/name="ROAD RIOT"
+config/description="Retro pseudo-3D motorcycle combat racing (MVP)."
+run/main_scene="res://scenes/main.tscn"
+config/features=PackedStringArray("4.3", "GL Compatibility")
+config/icon="res://icon.svg"
+
+[autoload]
+
+InputConfig="*res://scripts/autoload/input_config.gd"
+DebugCapture="*res://scripts/debug/debug_capture.gd"
+
+[display]
+
+; Native virtual resolution 480x270, upscaled by whole-number factors only.
+window/size/viewport_width=480
+window/size/viewport_height=270
+window/size/window_width_override=1440
+window/size/window_height_override=810
+; "viewport" renders the game at 480x270 and scales the final image => true pixel art.
+window/stretch/mode="viewport"
+; Height stays 270; wider phones (20:9) get a wider view instead of black bars.
+window/stretch/aspect="keep_height"
+window/stretch/scale_mode="integer"
+; Landscape only (sensor landscape allows both landscape directions).
+window/handheld/orientation=4
+
+[input_devices]
+
+pointing/emulate_touch_from_mouse=true
+
+[rendering]
+
+; Nearest-neighbour filtering everywhere: crisp pixels, no blur.
+textures/canvas_textures/default_texture_filter=0
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+2d/snap/snap_2d_transforms_to_pixel=true
+2d/snap/snap_2d_vertices_to_pixel=true
+environment/defaults/default_clear_color=Color(0, 0, 0, 1)

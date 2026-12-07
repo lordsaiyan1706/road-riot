@@ -1,0 +1,7 @@
+# Godot cache / imports (regenerated automatically when opening the project)
+.godot/
+*.tmp
+/android/
+/build/
+export_presets.cfg.bak
+__pycache__/
